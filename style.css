@@ -1,0 +1,800 @@
+
+* {
+    margin: 0;
+    padding: 0;
+    box-sizing: border-box;
+}
+
+body {
+    background-color: #eeeeee;
+    font-family: Arial, sans-serif;
+}
+
+.page {
+    width: 95%;
+    min-height: 453px;
+    margin: 15px auto;
+    background-color: #a3fac0;
+}
+
+header {
+    height: 71px;
+    background-color: #00c5b3;
+    display: flex;
+    align-items: center;
+    padding-left: 12px;
+}
+
+.avatar {
+    width: 63px;
+    height: 63px;
+    border-radius: 50%;
+    object-fit: cover;
+}
+
+.contacts {
+    margin-left: 55px;
+    text-align: center;
+    font-size: 12px;
+}
+
+.contacts p {
+    margin: 5px;
+}
+
+main {
+    display: flex;
+    flex-wrap: wrap;
+    align-items: flex-start;
+    padding: 12px;
+    gap: 24px;
+}
+
+.character {
+    position: relative;
+}
+
+.character img {
+    display: block;
+    object-fit: cover;
+}
+
+.character p {
+    position: absolute;
+    top: 8px;
+    left: 7px;
+    font-size: 12px;
+}
+
+.donkey img {
+    width: 104px;
+    height: 79px;
+}
+
+.fiona img {
+    width: 120px;
+    height: 160px;
+}
+
+.cat img {
+    width: 180px;
+    height: 135px;
+}
+
+.shrek {
+    margin-left: 10px;
+    margin-top: 0;
+}
+
+.shrek img {
+    width: 257px;
+    height: 129px;
+}
+
+.shrek p {
+    left: auto;
+    right: 8px;
+    top: 15px;
+}
+
+@media (max-width: 600px) {
+    main {
+        justify-content: center;
+    }
+
+    .shrek {
+        margin-left: 0;
+    }
+}.intro {
+    padding: 20px;
+    text-align: center;
+}
+
+.intro h1 {
+    font-size: 25px;
+    color: #176b3a;
+    margin-bottom: 12px;
+}
+
+.intro p {
+    font-size: 14px;
+    line-height: 1.6;
+}
+
+.descriptions {
+    padding: 20px;
+}
+
+.descriptions h2 {
+    text-align: center;
+    color: #176b3a;
+    margin-bottom: 20px;
+}
+
+.info {
+    background-color: #d0ffdc;
+    padding: 15px;
+    margin-bottom: 12px;
+    border-radius: 10px;
+}
+
+.info h3 {
+    color: #176b3a;
+    margin-bottom: 8px;
+}
+
+.info p {
+    font-size: 14px;
+    line-height: 1.5;
+}
+
+footer {
+    background-color: #00c5b3;
+    text-align: center;
+    padding: 20px;
+    line-height: 1.8;
+}
+
+footer h2 {
+    color: #ffffff;
+}
+
+
+/* Ефект для фотографій */
+.character img {
+    transition: 0.4s;
+    cursor: pointer;
+}
+
+.character img:hover {
+    transform: scale(1.08);
+    box-shadow: 0 5px 15px rgba(0, 0, 0, 0.3);
+    border-radius: 10px;
+}
+
+/* Ефект для блоків з описом */
+.info {
+    transition: 0.3s;
+    cursor: pointer;
+}
+
+.info:hover {
+    transform: translateY(-5px);
+    background-color: #8df5b0;
+    box-shadow: 0 5px 12px rgba(0, 0, 0, 0.2);
+}
+
+/* Ефект для заголовків */
+.intro h1,
+.descriptions h2 {
+    transition: 0.3s;
+}
+
+.intro h1:hover,
+.descriptions h2:hover {
+    color: #00a58e;
+    letter-spacing: 2px;
+}
+
+/* Ефект для шапки */
+header {
+    transition: 0.3s;
+}
+
+header:hover {
+    background-color: #00a99a;
+}
+
+/* Ефект для аватарки */
+.avatar {
+    transition: 0.4s;
+}
+
+.avatar:hover {
+    transform: rotate(10deg) scale(1.1);
+}
+
+/* Ефект для підвалу */
+footer {
+    transition: 0.3s;
+}
+
+footer:hover {
+    background-color: #009f91;
+}
+
+
+/* Hover ефект для контактів */
+.contacts {
+    transition: 0.4s;
+    cursor: pointer;
+}
+
+.contacts:hover {
+    transform: scale(1.15);
+    color: white;
+    text-shadow: 0 0 8px white;
+}
+
+/* Ефект для тексту контактів */
+.contacts p {
+    transition: 0.3s;
+}
+
+.contacts p:hover {
+    letter-spacing: 2px;
+    color: #176b3a;
+}
+
+.intro h1 {
+    animation: titleAnimation 2s infinite alternate;
+}
+
+@keyframes titleAnimation {
+    from {
+        transform: scale(1);
+    }
+    to {
+        transform: scale(1.04);
+        color: #00a58e;
+    }
+}
+
+.character img {
+    border: 3px solid white;
+    border-radius: 12px;
+    transition: 0.4s;
+}
+
+.character img:hover {
+    border-color: #00c5b3;
+    transform: scale(1.08) rotate(2deg);
+}
+
+.info {
+    border-left: 5px solid #00c5b3;
+    border-radius: 12px;
+    animation: appear 1s ease;
+}
+
+@keyframes appear {
+    from {
+        opacity: 0;
+        transform: translateY(20px);
+    }
+    to {
+        opacity: 1;
+        transform: translateY(0);
+    }
+}
+
+.top-button {
+    display: inline-block;
+    margin-top: 15px;
+    padding: 12px 25px;
+    background-color: #176b3a;
+    color: white;
+    text-decoration: none;
+    border-radius: 25px;
+    transition: 0.3s;
+}
+
+.top-button:hover {
+    background-color: #004d35;
+    transform: scale(1.1);
+    box-shadow: 0 5px 15px #176b3a;
+}
+body {
+    background: linear-gradient(
+        135deg,
+        #eaffef,
+        #b5ffd0,
+        #e0fff5
+    );
+}
+
+.page {
+    box-shadow: 0 5px 25px rgba(0, 0, 0, 0.15);
+    border-radius: 5px;
+}body {
+    background: linear-gradient(
+        135deg,
+        #eaffef,
+        #b5ffd0,
+        #e0fff5
+    );
+}
+
+.page {
+    box-shadow: 0 5px 25px rgba(0, 0, 0, 0.15);
+    border-radius: 5px;
+}
+
+body {
+    background: linear-gradient(
+        135deg,
+        #eaffef,
+        #b5ffd0,
+        #e0fff5
+    );
+}
+
+.page {
+    box-shadow: 0 5px 25px rgba(0, 0, 0, 0.15);
+    border-radius: 5px;
+}
+
+.page {
+    box-shadow: 0 0 25px rgba(0, 150, 80, 0.3);
+    transition: 0.4s;
+}
+
+.page:hover {
+    box-shadow: 0 0 35px rgba(0, 150, 80, 0.5);
+}.page {
+    box-shadow: 0 0 25px rgba(0, 150, 80, 0.3);
+    transition: 0.4s;
+}
+
+.page:hover {
+    box-shadow: 0 0 35px rgba(0, 150, 80, 0.5);
+}
+
+.info:nth-child(2) {
+    background-color: #c8ffd8;
+}
+
+.info:nth-child(3) {
+    background-color: #b5f5c9;
+}
+
+.info:nth-child(4) {
+    background-color: #d9ffe4;
+}
+
+.info:nth-child(5) {
+    background-color: #baffd0;
+}
+
+.info:hover {
+    transform: translateX(10px) scale(1.02);
+}
+
+a {
+    transition: 0.3s;
+}
+
+a:hover {
+    letter-spacing: 2px;
+    text-shadow: 0 0 5px #00c5b3;
+}
+
+::selection {
+    background-color: #176b3a;
+    color: white;
+}
+
+.intro h1,
+.descriptions h2 {
+    position: relative;
+    display: inline-block;
+}
+
+.intro h1::after,
+.descriptions h2::after {
+    content: "";
+    display: block;
+    width: 0;
+    height: 4px;
+    background-color: #00c5b3;
+    margin: 5px auto;
+    transition: 0.4s;
+    border-radius: 5px;
+}
+
+.intro h1:hover::after,
+.descriptions h2:hover::after {
+    width: 100%;
+}
+
+html {
+    scroll-behavior: smooth;
+}
+
+.avatar {
+    animation: avatarMove 3s infinite alternate;
+}
+
+@keyframes avatarMove {
+    from {
+        transform: rotate(-5deg);
+    }
+
+    to {
+        transform: rotate(5deg);
+    }
+}
+
+footer p {
+    transition: 0.3s;
+}
+
+footer p:hover {
+    transform: scale(1.1);
+    color: #ffffff;
+    letter-spacing: 1px;
+}
+
+
+.menu {
+    display: flex;
+    justify-content: center;
+    gap: 25px;
+    flex-wrap: wrap;
+    padding: 18px;
+    background: #176b3a;
+}
+
+.menu a {
+    color: white;
+    text-decoration: none;
+    font-weight: bold;
+    transition: 0.3s;
+}
+
+.menu a:hover {
+    color: #a3fac0;
+    transform: scale(1.15);
+}
+
+.facts, .about {
+    padding: 25px;
+    text-align: center;
+}
+
+.facts h2, .about h2 {
+    color: #176b3a;
+    margin-bottom: 20px;
+}
+
+.fact {
+    background: #d0ffdc;
+    padding: 18px;
+    margin: 12px 0;
+    border-radius: 15px;
+    transition: 0.3s;
+}
+
+.fact:hover {
+    transform: scale(1.04);
+    background: #8df5b0;
+}
+
+.fact h3 {
+    color: #176b3a;
+    margin-bottom: 10px;
+}
+
+.quote {
+    background: #176b3a;
+    color: white;
+    text-align: center;
+    padding: 35px 20px;
+    margin: 15px;
+    border-radius: 15px;
+}
+
+.quote p {
+    font-size: 20px;
+    font-style: italic;
+    margin: 15px;
+}
+
+.about p {
+    line-height: 1.8;
+    margin-bottom: 15px;
+}
+
+/* Кнопка перемикання */
+.theme-button {
+    padding: 12px 18px;
+    border: none;
+    border-radius: 25px;
+    background: #176b3a;
+    color: white;
+    font-size: 14px;
+    cursor: pointer;
+    transition: 0.3s;
+    margin-left: auto;
+    margin-right: 20px;
+}
+
+.theme-button:hover {
+    background: #004d35;
+    transform: scale(1.1);
+}
+
+/* Темна тема */
+body.dark-mode {
+    background: #17251d;
+    color: white;
+}
+
+.dark-mode .page {
+    background: #263d30;
+}
+
+.dark-mode .intro h1,
+.dark-mode .descriptions h2,
+.dark-mode .facts h2,
+.dark-mode .about h2 {
+    color: #a3fac0;
+}
+
+.dark-mode .info,
+.dark-mode .fact {
+    background: #385744;
+    color: white;
+}
+
+.dark-mode .quote {
+    background: #102c1c;
+}
+
+.dark-mode .menu {
+    background: #102c1c;
+}
+
+.dark-mode footer {
+    background: #102c1c;
+}
+
+.dark-mode .info h3,
+.dark-mode .fact h3 {
+    color: #a3fac0;
+}
+
+.dark-mode .about,
+.dark-mode .descriptions,
+.dark-mode .facts {
+    color: white;
+}
+
+
+/* Кнопки в шапці */
+.header-buttons {
+    display: flex;
+    align-items: center;
+    gap: 10px;
+    margin-left: auto;
+    margin-right: 15px;
+}
+
+/* Кнопка теми */
+.theme-button,
+.menu-toggle {
+    padding: 12px 18px;
+    border: none;
+    border-radius: 12px;
+    background: #176b3a;
+    color: white;
+    font-size: 15px;
+    cursor: pointer;
+    transition: 0.3s;
+}
+
+.theme-button:hover,
+.menu-toggle:hover {
+    background: #004d35;
+    transform: scale(1.05);
+}
+
+/* Кнопка меню на комп'ютері прихована */
+.menu-toggle {
+    display: none;
+}
+
+/* Темна тема */
+body.dark-mode {
+    background: #14251b;
+    color: white;
+}
+
+.dark-mode .page {
+    background: #263d30;
+}
+
+.dark-mode .intro h1,
+.dark-mode .descriptions h2,
+.dark-mode .facts h2,
+.dark-mode .about h2 {
+    color: #a3fac0;
+}
+
+.dark-mode .info,
+.dark-mode .fact {
+    background: #385744;
+    color: white;
+}
+
+.dark-mode .quote,
+.dark-mode footer {
+    background: #102c1c;
+    color: white;
+}
+
+.dark-mode .menu {
+    background: #102c1c;
+}
+
+.dark-mode .about {
+    color: white;
+}
+
+/* Адаптивність */
+@media screen and (max-width: 600px) {
+
+    header {
+        flex-wrap: wrap;
+        flex-direction: row;
+        justify-content: space-between;
+    }
+
+    .header-buttons {
+        margin-left: auto;
+        margin-right: 5px;
+    }
+
+    .menu-toggle {
+        display: block;
+    }
+
+    .theme-button {
+        font-size: 13px;
+        padding: 12px;
+    }
+}
+
+/* Кнопки перемикання */
+.view-buttons {
+    display: flex;
+    gap: 8px;
+    margin-left: auto;
+    padding: 10px;
+}
+
+.view-buttons button {
+    background: #176b3a;
+    color: white;
+    border: none;
+    padding: 10px 14px;
+    border-radius: 10px;
+    cursor: pointer;
+    transition: 0.3s;
+}
+
+.view-buttons button:hover {
+    background: #004d35;
+    transform: scale(1.05);
+}
+
+/* Режим телефона */
+body.mobile-view .page {
+    width: 390px;
+    max-width: 100%;
+    margin: 15px auto;
+}
+
+body.mobile-view main {
+    flex-direction: column;
+    align-items: center;
+}
+
+body.mobile-view .character {
+    width: 100%;
+    text-align: center;
+}
+
+body.mobile-view .character img {
+    max-width: 100%;
+    height: auto;
+    margin: auto;
+}
+
+/* Режим комп'ютера */
+body.desktop-view .page {
+    width: 95%;
+    margin: 15px auto;
+}
+
+body.desktop-view main {
+    flex-direction: row;
+    flex-wrap: wrap;
+    align-items: flex-start;
+}
+.back-top {
+    display: inline-block;
+    position: fixed;
+    bottom: 20px;
+    right: 20px;
+    background: #176b3a;
+    color: white;
+    padding: 14px;
+    border-radius: 50px;
+    text-decoration: none;
+    box-shadow: 0 4px 12px #888;
+    transition: 0.3s;
+    z-index: 100;
+}
+
+.back-top:hover {
+    transform: translateY(-7px);
+    background: #00a58e;
+}
+
+.more, .favorite {
+    padding: 25px;
+    margin: 15px;
+    text-align: center;
+    background: #d0ffdc;
+    border-radius: 15px;
+}
+
+.more button, .favorite button {
+    background: #176b3a;
+    color: white;
+    border: none;
+    padding: 12px 22px;
+    margin: 12px;
+    border-radius: 20px;
+    cursor: pointer;
+    transition: 0.3s;
+}
+
+.more button:hover,
+.favorite button:hover {
+    background: #00a58e;
+    transform: scale(1.1);
+}
+
+.favorite select {
+    padding: 10px;
+    border-radius: 10px;
+    border: 2px solid #176b3a;
+}
+
+body {
+    animation: pageStart 1s ease;
+}
+
+@keyframes pageStart {
+    from {
+        opacity: 0;
+        transform: translateY(15px);
+    }
+
+    to {
+        opacity: 1;
+        transform: translateY(0);
+    }
+}
